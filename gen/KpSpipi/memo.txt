@@ -1,0 +1,6 @@
+Kp->YpipiのひとつとしてSpipiを作る。
+この時、最初の反応のIndexのうち
+0 : Sigma
+1 : pi+ (detect)
+2 : pi0
+となる。

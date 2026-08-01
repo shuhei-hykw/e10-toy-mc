@@ -1,0 +1,6 @@
+Kp->YpipiのひとつとしてLpipiを作る。
+この時、最初の反応のIndexのうち
+0 : Lambda
+1 : pi+ (detect)
+2 : pi-
+となる。

@@ -1,0 +1,10 @@
+gen_sigmap_onHの方は、Sigma+からの崩壊pi+を見ている。
+この時最初のKPI反応では
+0 : Sigma+
+1 : pi-
+次のSigmaの崩壊では
+0 : neutron
+1 : pi+
+のつもり。
+
+gen_sigmam_onHはただのKpi反応

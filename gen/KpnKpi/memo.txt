@@ -1,0 +1,4 @@
+最初のベクトル(nKpi)のうち
+0 : neutron
+1 : K-
+2 : pi+ (detect)
